@@ -1,0 +1,11 @@
+name: test
+on:
+  pull_request:
+  push:
+    paths: ['engine.js', 'registry.mjs', 'registry.test.mjs', 'strategy.json']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: node --test
