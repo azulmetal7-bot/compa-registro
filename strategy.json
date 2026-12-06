@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "params": { "er": 0.2, "k": 0.9 },
+  "hz": { "4h": 6, "1d": 5, "1w": 4 },
+  "cost": 0.05,
+  "pairs": ["BTC", "SOL", "LINK", "ETH", "XRP", "UNI"],
+  "tfs": ["4h", "1d", "1w"],
+  "hosts": ["https://data-api.binance.vision", "https://data.binance.com"],
+  "pages": 3,
+  "maxCatchup": 200,
+  "lateMin": { "4h": 45, "1d": 90, "1w": 180 }
+}
