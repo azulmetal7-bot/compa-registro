@@ -3,24 +3,46 @@
  "eng": "201537561679",
  "desde": 1796572800000,
  "filas": {
-  "signals": 48,
-  "outcomes": 0
+  "signals": 54,
+  "outcomes": 1
  },
- "tardias": 30,
+ "tardias": 36,
  "head": {
-  "signals": "78c6d69ebfaeedc3c2af44dc47c6511eba8983552ada6355092ed38ba40134ac",
-  "outcomes": "0000000000000000000000000000000000000000000000000000000000000000"
+  "signals": "ffe4e6b00bb895ad7874fd517e5a8f95457a16561e32876dd3b24febc0d58b1f",
+  "outcomes": "3b950ad7715cbc8cfd1a3c612a11df79378c84be77767d1e9c1d4817701b5e16"
  },
  "global": {
-  "n": 0,
+  "n": 1,
   "w": 0,
   "p": 0,
   "lo": 0,
-  "hi": 0,
-  "R": 0,
-  "Rlo": 0,
-  "Rhi": 0
+  "hi": 0.7935,
+  "R": -1.05,
+  "Rlo": -1.05,
+  "Rhi": 0.5369
  },
- "porPar": {},
- "porVersion": {}
+ "porPar": {
+  "XRP|4h": {
+   "n": 1,
+   "w": 0,
+   "p": 0,
+   "lo": 0,
+   "hi": 0.7935,
+   "R": -1.05,
+   "Rlo": -1.05,
+   "Rhi": 0.5369
+  }
+ },
+ "porVersion": {
+  "1.0.0/201537561679": {
+   "n": 1,
+   "w": 0,
+   "p": 0,
+   "lo": 0,
+   "hi": 0.7935,
+   "R": -1.05,
+   "Rlo": -1.05,
+   "Rhi": 0.5369
+  }
+ }
 }
