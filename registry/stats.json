@@ -3,12 +3,12 @@
  "eng": "201537561679",
  "desde": 1796572800000,
  "filas": {
-  "signals": 774,
+  "signals": 780,
   "outcomes": 58
  },
- "tardias": 372,
+ "tardias": 378,
  "head": {
-  "signals": "5c864a0f2cbe596251dbfd79756504b8b0c3cfa957a6a34390e368bcb20fb998",
+  "signals": "2ae8fcd0fca2f54f56f60f29f5a5427b5cb569bee4e102bd8bc8db666a1ef35c",
   "outcomes": "64a290108c92f3d27eba3618271d0f5279290eee6b6e7bae73e54758080395cf"
  },
  "global": {
